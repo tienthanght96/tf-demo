@@ -1,0 +1,7 @@
+.godot/
+build/
+node_modules/
+__pycache__/
+*.pem
+.wrangler/
+.local/

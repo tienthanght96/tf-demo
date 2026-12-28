@@ -1,0 +1,12 @@
+{
+  "name": "axie-battle-tools",
+  "private": true,
+  "description": "Libraries of the checks and asset bakers",
+  "dependencies": {
+    "@axieinfinity/mixer": "^1.4.9",
+    "@napi-rs/canvas": "^1.2.1",
+    "@pixi-spine/base": "^4.0.3",
+    "@pixi-spine/runtime-3.8": "^4.0.3",
+    "pixi.js": "^7.2.4"
+  }
+}

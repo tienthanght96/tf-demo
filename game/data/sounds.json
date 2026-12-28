@@ -1,0 +1,22 @@
+{
+  "heard": ["aquatic-back", "aquatic-horn", "aquatic-mouth", "aquatic-tail", "bird-horn", "bird-mouth", "bird-tail", "bug-horn", "bug-mouth", "bug-tail"],
+  "pan": 0.55,
+  "each": {"gain": -5, "vary": 0.5, "gap": 0.07},
+  "ui": ["click", "main", "hover", "choose", "place", "away"],
+  "sounds": {
+    "aquatic-ult": {"gain": 1, "vary": 0}, "plant-ult": {"gain": 1, "vary": 0}, "bird-ult": {"gain": 1, "vary": 0},
+    "beast-ult": {"gain": 1, "vary": 0}, "bug-ult": {"gain": 1, "vary": 0}, "reptile-ult": {"gain": 1, "vary": 0},
+    "plant-back": {"vary": 0}, "plant-mouth": {"vary": 0}, "bird-back": {"vary": 0}, "bug-back": {"vary": 0},
+    "hit": {"gain": -15, "vary": 1.5, "gap": 0.09}, "crit": {"gain": -8, "vary": 1, "gap": 0.12}, "hurt": {"gain": -14, "vary": 1.5, "gap": 0.12},
+    "block": {"gain": -14, "vary": 1, "gap": 0.25}, "shield": {"gain": -13, "vary": 0, "gap": 0.5}, "heal": {"gain": -13, "vary": 0, "gap": 0.6}, "boost": {"gain": -13, "vary": 0, "gap": 0.5},
+    "freeze": {"gain": -11, "gap": 0.4}, "poison": {"gain": -11, "gap": 0.4},
+    "die": {"gain": -8, "vary": 0, "gap": 0.12}, "down": {"gain": -3, "vary": 0}, "rise": {"gain": -8, "vary": 0, "gap": 0.4},
+    "wave": {"gain": -3, "vary": 0}, "clear": {"gain": -3, "vary": 0}, "warning": {"gain": 3, "vary": 0}, "boss-land": {"gain": 3, "vary": 0},
+    "rage": {"gain": 1}, "howl": {"gain": 0}, "call": {"gain": -2}, "boss-bite": {"gain": -1}, "boss-swing": {"gain": -4},
+    "swing": {"gain": -17, "vary": 1.5, "gap": 0.15}, "spit": {"gain": -14, "vary": 1.5, "gap": 0.12},
+    "star-1": {"gain": -1, "vary": 0}, "star-2": {"gain": -1, "vary": 0}, "star-3": {"gain": 0, "vary": 0}, "stars": {"gain": 0, "vary": 0},
+    "cut-in": {"gain": 1, "vary": 0}, "glint": {"gain": -3, "vary": 0}, "stare": {"gain": 2, "vary": 0}, "rush": {"gain": 2, "vary": 0}, "lost": {"gain": -1, "vary": 0},
+    "blow": {"gain": 5, "vary": 0}, "hail": {"gain": -3, "vary": 0}, "turn": {"gain": -11}, "closed": {"gain": -5, "vary": 0}, "opened": {"gain": -6, "vary": 0},
+    "click": {"gain": -4}, "main": {"gain": 0, "vary": 0}, "hover": {"gain": -18, "gap": 0.08}, "choose": {"gain": -4}, "place": {"gain": -3, "vary": 0}, "away": {"gain": -5, "vary": 0}
+  }
+}

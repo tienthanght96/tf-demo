@@ -1,0 +1,16 @@
+# Recordings of real instruments some sounds are made with. Both libraries are public domain (CC0 1.0): github.com/sgossner/VCSL, github.com/sgossner/VSCO-2-CE
+# library  pattern of the path (a * may stand for anything)
+vcsl Idiophones/Plucked Idiophones/Kalimba, Tanzania/*
+vcsl Chordophones/Composite Chordophones/Concert Harp/*
+vcsl Idiophones/Struck Idiophones/Hand Chimes/*
+vcsl Idiophones/Friction Idiophones/Wine Glasses/Sustains/*
+vsco Strings/Cello Section/trem/*
+vsco Strings/Violin Section/Trem/*
+vsco Brass/F Horn/sus/*
+vsco Brass/Tenor Trombone/sus/*
+vsco Woodwinds/Flute/expvib/*
+vsco Percussion/Glock/*
+vsco VSCO 1 Percussion/drums/other/ethnic/giant/*
+vsco VSCO 1 Percussion/varMetal/Gong/gong_*
+vsco VSCO 1 Percussion/varMetal/Cymbals/susp/*
+vsco Miscellania Raw/Misc 1/*

@@ -1,0 +1,6 @@
+Everything in this folder is made by tools/sound.sh: built from nothing in tools/sound/sfx.py, some with a drum, a bell or a few
+notes recorded on real instruments, from two public domain libraries (CC0 1.0):
+  Versilian Community Sample Library    https://github.com/sgossner/VCSL
+  VSCO 2 Community Edition              https://github.com/sgossner/VSCO-2-CE
+
+Nothing here comes from Axie Infinity: Origins or from Eteru.

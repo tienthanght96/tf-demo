@@ -1,0 +1,19 @@
+{
+	"beats": {
+		"attack/melee/normal-attack": 0.74, "attack/melee/horn-gore": 0.56, "attack/melee/mouth-bite": 0.76, "attack/melee/multi-attack": 0.8, "attack/melee/shrimp": 0.88,
+		"attack/melee/tail-multi-slap": 0.45, "attack/melee/tail-roll": 0.52, "attack/melee/tail-smash": 0.52, "attack/melee/tail-thrash": 0.6,
+		"attack/ranged/cast-fly": 0.33, "attack/ranged/cast-high": 0.5, "attack/ranged/cast-low": 0.5, "attack/ranged/cast-multi": 0.4, "attack/ranged/cast-tail": 0.45, "battle/get-buff": 0.6
+	},
+	"foes": {
+		"slime": { "size": 0.21, "moves": { "jump": ["attack/melee/bounce", 0.53] } },
+		"forest-slime-flower": { "size": 0.17, "moves": { "throw": ["attack/ranged/throw-slime", 0.5] } },
+		"treant": { "size": 0.24, "moves": { "hit": ["attack/melee/normal-attack", 0.51] } },
+		"aqua-slime-atk": { "size": 0.21, "moves": { "hit": ["attack/melee/normal-attack-01", 0.35] } },
+		"aqua-slime-def": { "size": 0.24, "moves": { "hit": ["attack/melee/normal-attack", 0.46] } },
+		"aqua-slime-sup": { "size": 0.2, "moves": { "heal": ["attack/ranged/cast", 0.5], "throw": ["attack/ranged/cast", 0.4] } },
+		"aqua-wolf": { "size": 0.165, "moves": { "hit": ["attack/melee/normal-attack", 0.38] } },
+		"gray-wolf": { "size": 0.165, "moves": { "hit": ["attack/melee/normal-attack", 0.58] } },
+		"alpha-wolf": { "size": 0.13, "moves": { "hit": ["attack/melee/scratch-attack", 0.63], "leap": ["attack/melee/Jump-scratch-attack", 0.63] } },
+		"werewolf": { "size": 0.135, "moves": { "hit": ["attack/melee/normal-attack", 0.51], "bite": ["attack/melee/bite-attack", 0.28], "howl": ["attack/ranged/cast-high", 0.57], "call": ["battle/get-buff", 0.5] } }
+	}
+}

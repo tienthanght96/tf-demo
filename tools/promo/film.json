@@ -1,0 +1,20 @@
+{
+  "shots": [
+    {"kind": "boot", "long": 1.9},
+    {"kind": "title", "clip": "battle", "from": 2.6, "long": 3.5},
+    {"clip": "pick", "from": 0.0, "hold": 0.8, "speed": 1.35, "long": 7.4, "stage": ["STAGE 1", "PICK FIVE"], "say": [[0.95, 3.9, "plant", "Twelve Axies to choose from. Pick five, one for each lane."], [4.1, 6.5, "plant", "Peek at every wave, then bring the classes that beat it."]]},
+    {"clip": "battle", "from": 3.6, "hold": 0.8, "long": 4.4, "stage": ["STAGE 2", "THEY FIGHT/ON THEIR OWN"], "say": [[0.95, 4.3, "aquatic", "Ranged Axies shoot down the lanes from far away."]]},
+    {"clip": "battle", "from": 9.9, "long": 3.5, "say": [[0.1, 3.4, "beast", "Melee Axies hold their tile and hit what stands in front."]]},
+    {"clip": "cards", "from": 0.9, "hold": 0.8, "long": 5.6, "stage": ["STAGE 3", "EVERY PART/IS A CARD"], "zoom": [[1.0, 0.5, 0.5, 1.0], [1.6, 0.82, 0.5, 1.7], [3.6, 0.82, 0.5, 1.7], [4.2, 0.5, 0.5, 1.0]], "say": [[0.95, 5.5, "bird", "Back, horn, mouth, tail: 24 skills. The card that acts lights up."]]},
+    {"clip": "ult-aquatic", "from": 0.8, "hold": 0.8, "long": 2.4, "stage": ["STAGE 4", "SIX/ULTIMATES"], "tag": ["aquatic", "AQUATIC", "Heart of the Tide"]},
+    {"clip": "ult-plant", "from": 0.75, "long": 1.5, "tag": ["plant", "PLANT", "Lotus of Four Winds"]},
+    {"clip": "ult-bird", "from": 0.95, "long": 1.5, "tag": ["bird", "BIRD", "Verdict of the Storm"]},
+    {"clip": "ult-beast", "from": 0.95, "long": 1.5, "tag": ["beast", "BEAST", "Falling Sun"]},
+    {"clip": "ult-bug", "from": 0.75, "long": 1.5, "tag": ["bug", "BUG", "Crimson Hive"]},
+    {"clip": "ult-reptile", "from": 0.95, "long": 1.6, "tag": ["reptile", "REPTILE", "Coils of the Dragon"]},
+    {"clip": "status", "from": 1.9, "hold": 0.8, "long": 5.2, "stage": ["STAGE 5", "FREEZE IT,/POISON IT"], "say": [[0.95, 5.1, "bug", "Ice slows the boss down. Poison eats its health away."]]},
+    {"clip": "turn", "from": 0.4, "hold": 0.8, "long": 3.5, "stage": ["STAGE 6", "TURN/THE BOARD"], "say": [[0.95, 3.4, "reptile", "Two sides to watch from. Turn at any moment."]]},
+    {"clip": "boss", "from": 2.7, "hold": 0.8, "long": 5.6, "stage": ["FINAL STAGE", "FOUR WAVES,/ONE BOSS"], "say": [[3.2, 5.5, "beast", "That is a lot of teeth."]]},
+    {"clip": "end", "from": 0.9, "long": 13.2, "say": [[9.0, 12.5, "beast", "Three stars: beat the boss, lose one Axie at most, finish within 3:20."]], "box": [9, 12, 236]}
+  ]
+}
